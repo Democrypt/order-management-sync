@@ -1,0 +1,31 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Document status badges */
+.badge-created  { background: #dbeafe; color: #1d4ed8; }
+.badge-sent     { background: #f3f4f6; color: #6b7280; }
+.badge-signed   { background: #dcfce7; color: #15803d; }
+.badge-rejected { background: #fee2e2; color: #dc2626; }
+.badge-cancelled{ background: #f3f4f6; color: #6b7280; }
+
+/* Action badges */
+.action-created { background: #dcfce7; color: #15803d; }
+.action-updated { background: #fff7ed; color: #c2410c; }
+.action-skipped { background: #f3f4f6; color: #9ca3af; }
+
+/* Sync run status badges */
+.sync-badge {
+  border: 1.5px solid;
+  background: #fff;
+  padding: 3px 12px;
+}
+.sync-success { border-color: #22c55e; color: #15803d; }
+.sync-partial { border-color: #f97316; color: #c2410c; }
+.sync-failed  { border-color: #d1d5db; color: #6b7280; }

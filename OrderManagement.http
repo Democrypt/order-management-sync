@@ -1,0 +1,26 @@
+@baseUrl = https://localhost:7000
+
+### Run document synchronization
+POST {{baseUrl}}/api/sync/documents
+Content-Type: application/json
+
+###
+
+### Get documents for order ORD-001
+GET {{baseUrl}}/api/orders/ORD-001/documents
+
+###
+
+### Get documents for order ORD-002
+GET {{baseUrl}}/api/orders/ORD-002/documents
+
+###
+
+### Get sync logs (latest 50)
+GET {{baseUrl}}/api/sync/logs
+
+###
+
+### Resend latest sync log to Google Sheets
+POST {{baseUrl}}/api/sync/logs/latest/send-to-google
+Content-Type: application/json
